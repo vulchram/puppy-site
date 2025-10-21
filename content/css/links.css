@@ -1,0 +1,27 @@
+
+#links-box .pinkbox span a {
+	font-size: .6em;
+	border: white solid;
+	background-color: var(--pink-white);
+	box-shadow: 3px 2px 0px 1px var(--bright-pink);
+	border-radius: 10px;
+	padding: 5px;
+	margin: 10px;
+	text-wrap: nowrap;
+}
+#links-box .pinkbox span a:hover {
+	font-size: .62em;
+	background-color: white;
+	box-shadow: 4px 3px 0px 2px var(--bright-pink);
+	color: var(--pink-brown);
+	
+}
+#links-box .pinkbox span p {
+	font-size: .7em;
+}
+
+#links-box .pinkbox {
+	color: var(--pink-white);
+	overflow: hidden;
+}
+

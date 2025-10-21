@@ -1,0 +1,44 @@
+#home-grid {
+	display: grid;
+	grid:
+	  "fishis" 20%
+	  "bio" auto
+	  "announcements" 30vh
+	  /100%;
+	height: 100%;
+}
+
+#me-box {
+	grid-area: bio;
+	margin: 0 0 0 15%;
+	padding-left: 40px;
+}
+
+#intro {
+	font-size: 2.2em;
+}
+
+#top-text {
+	background-color: var(--pink-white);
+	border-radius: 10px;
+	padding: 0 10px 0;
+	margin-bottom: .5em;
+	font-size: 0.6em;
+}
+
+#announce-box {
+	grid-area: announcements;
+}
+
+#fishi-box {
+	grid-area: fishis;
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-around;
+}
+
+#fishi-box img {
+	width: 15%;
+	height: auto;
+	opacity: 0.6;
+}

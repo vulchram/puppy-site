@@ -1,0 +1,121 @@
+
+:root {
+  /*color palette*/
+  --dark-brown: #4c0007;
+  --bright-pink: #fe7291;
+  --pink-white: #fff1f7;
+  --pink-brown: #843447;
+  --dull-pink: #ee7891;
+  --peach: #e8958f;
+  --pink: #FFDBE4;
+  --head-font: 'Katto - Personal Use Outline', Georgia, serif;
+  --body-font: 'Cottontail', Garamond, sans-serif;
+}
+
+@font-face {
+	font-family: 'Katto - Personal Use Outline';
+    src: url('assets/Katto-PersonalUse-Outline.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Cottontail';
+    src: url('assets/Cottontail.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+  background-image: url("assets/background.png");
+  background-color: MistyRose;
+  color: var(--dark-brown);
+  font-family: var(--body-font);
+  font-size: 2em;
+  padding: 0;
+  margin: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.75em;
+  font-family: var(--head-font);
+  display: inline;
+}
+
+p {
+  font-family: var(--body-font);
+  margin: 0;
+  display: inline-block;
+}
+
+a {
+  color: var(--dark-brown);
+  font-family: var(--body-font);
+  text-decoration: none;
+  background-color: transparent;
+  display: inline-block;
+}
+
+ul {
+  font-family: var(--head-font);
+  list-style: none;
+  font-size: 3rem;
+  margin: 0;
+  padding: 0;
+}
+
+footer {
+  justify-self: center;
+  align-self: center;
+  font-family: Garamond, monospace;
+  font-weight: bold;
+  font-size: .5em;
+}
+
+.pinkbox {
+  background: var(--pink);
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem;
+}
+
+ /* Hide scrollbar for Chrome, Safari and Opera */
+.no-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scroll {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+} 
+
+@media (max-width: 800px){
+  ul {
+	font-size: 2.5rem;
+  }
+  h1 {
+	font-size: 3rem;
+  }
+  body {
+	font-size: 1.5em;
+  }
+  .pinkbox {
+	border-radius: 5px;
+	padding: 1rem;
+	margin: 1rem;
+}
+}
+@media (max-width: 400px){
+  ul {
+  	font-size: 1.7rem;
+  }
+  h1 {
+  	font-size: 2rem;
+  }
+  body {
+  	font-size: 1em;
+  }
+}

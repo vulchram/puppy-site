@@ -1,0 +1,27 @@
+
+.gridContainer {
+	display: grid;
+	justify-items: center;
+	height: 100vh;
+	grid:
+		"image" 4fr
+		"heading" 1fr
+		"message" 1fr
+		/1fr;
+}
+
+h1 {
+	grid-area: heading;
+}
+p {
+	grid-area: message;
+}
+img {
+	grid-area: image;
+	height: 70vh;
+	width: auto;
+}
+body {
+	background-blend-mode: screen;
+	background-color: var(--dull-pink);
+}
