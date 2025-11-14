@@ -171,7 +171,8 @@ footer {
 		border-top: 5px solid var(--pink-white);
 	}
 	#footer {
-		justify-self: start; 
+		justify-self: start;
+		font-size: 0.3rem;
 	}
 }
 
