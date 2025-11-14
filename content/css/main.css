@@ -125,6 +125,7 @@ footer {
 	#kibby{
 		right: 0;
 		min-width: 75px;
+		bottom: 0;
 	}
 	.woodBorder {
 		border: none;
