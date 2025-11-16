@@ -17,8 +17,12 @@
   <body>
       <div class="woodBorder">
       <div id="mainContainer">
-		  <img src="assets/web_girl_mouth-close.png" alt="" aria-hidden="true" id="puppyWindow">
-		  <img src="assets/corner_kibby.png" alt="" aria-hidden="true" id="kibby">
+		  <div id=puppyWindow alt="" aria-hidden="true">
+		  {{ '/public/assets/web_girl.svg' | svgContents | safe }}
+		  </div>
+		  <div id=kibby alt="" aria-hidden="true">
+		  {{ '/public/assets/corner_kibby.svg' | svgContents | safe }}
+		  </div>
         <nav class="menuContainer">
           <ul class="menu">
             <li class="tabs {{ activeTab('home', activetab) }}"><a href="index.html">HOME</a></li>
