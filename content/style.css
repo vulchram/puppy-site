@@ -2,6 +2,7 @@
 :root {
   /*color palette*/
   --dark-brown: #4c0007;
+  --chocolate-brown: #8a3631;
   --bright-pink: #fe7291;
   --pink-white: #fff1f7;
   --pink-brown: #843447;
@@ -28,8 +29,8 @@
 }
 
 body {
-  background-image: url("assets/background.png");
-  background-color: MistyRose;
+  background-image: url('assets/background square tile.png');
+  background-color: var(--pink);
   color: var(--dark-brown);
   font-family: var(--body-font);
   font-size: 2em;

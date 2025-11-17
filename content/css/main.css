@@ -14,11 +14,17 @@ img {
   height: auto;
   z-index: 99;
 }
-#puppyWindow:hover {
+#open_mouth {
+  visibility: hidden;
+}
+#puppyWindow svg:hover {
   rotate: -5deg;
 }
-#mainContainer:has(:not(.active) > a:hover) #puppyWindow {
+#mainContainer:has(:not(.active) > a:hover) #puppyWindow svg {
   rotate: -2.5deg;
+}
+#puppyWindow svg:hover #open_mouth, #mainContainer:has(:not(.active) > a:hover) #open_mouth {
+  visibility: visible;	
 }
 #kibby{
   position: absolute;

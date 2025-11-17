@@ -33,12 +33,39 @@
 #fishi-box {
 	grid-area: fishis;
 	display: flex;
-	align-items: flex-start;
+	align-items: stretch;
 	justify-content: space-around;
+	gap: 0 2%;
+	padding-bottom: 3%;
 }
 
-#fishi-box img {
-	width: 15%;
-	height: auto;
+#fishi-box svg {
+	width: 100%;
 	opacity: 0.6;
+}
+
+#fishi2 svg {
+	.fishi_body {
+		fill: var(--peach);
+	}
+	rotate: -17deg;
+}
+#fishi3 svg {
+	.fishi_body {
+		fill: var(--chocolate-brown);
+	}
+	transform: scaleX(-1);
+	rotate: 15deg;
+}
+#fishi4 svg {
+	.fishi_body {
+		fill: var(--pink-brown);
+	}
+	transform: scaleY(-1);
+}
+#fishi5 svg {
+	.fishi_body {
+		fill: var(--dull-pink);
+	}	
+	transform: scaleX(-1);
 }
