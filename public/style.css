@@ -29,7 +29,9 @@
 }
 
 body {
-  background-image: url('assets/background square tile.png');
+  background-image: url('assets/background flowers.svg'), url('assets/background square tile.png');
+  background-repeat: no-repeat, repeat;
+  background-size: cover, auto;
   background-color: var(--pink);
   color: var(--dark-brown);
   font-family: var(--body-font);
